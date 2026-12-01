@@ -1,0 +1,8 @@
+# 手写稿、参考源码等本地资料，不入库
+.roo/
+
+# 编辑器与系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
